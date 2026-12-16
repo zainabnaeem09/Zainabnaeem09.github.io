@@ -1,0 +1,322 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Zainab Naeem</title>
+<meta name="claude:search" content="Personal portfolio website of Zainab Naeem, an Artificial Intelligence student who builds software in C++. Colourful, bold layout with six project cards including a learning management system and an online shopping system, skills, learning path, and her email, phone and GitHub. Light and dark theme. Also called student portfolio.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+/* Layout: bold hero with a monogram card and floating coloured shapes, colour-coded sections, and a solid violet contact block */
+:root{
+  --bg:#FAF8FF; --surface:#FFFFFF; --fg:#17142B; --muted:#5D5878; --line:#E3DFF2;
+  --pink:#E0246F; --pink-soft:#FDE4EE;
+  --violet:#6A3DF0; --violet-soft:#EAE3FF;
+  --teal:#0C9484; --teal-soft:#D9F4EF;
+  --amber:#F5A524; --amber-soft:#FFEFCF;
+  --blue:#2F6BFF; --blue-soft:#DDE8FF;
+  --on-solid:#FFFFFF; --contact-bg:#5B34E8;
+  --display:'Bricolage Grotesque','Trebuchet MS',sans-serif;
+  --body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12101F; --surface:#1B1830; --fg:#ECEAF6; --muted:#A8A3C6; --line:#2E2A4A;
+  --pink:#FF5C9A; --pink-soft:#3A1628;
+  --violet:#A58BFF; --violet-soft:#2A2250;
+  --teal:#3FD9C6; --teal-soft:#123530;
+  --amber:#FFC24D; --amber-soft:#3D2E10;
+  --blue:#7BA3FF; --blue-soft:#182B52;
+  --on-solid:#12101F; --contact-bg:#3A2A8C;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12101F; --surface:#1B1830; --fg:#ECEAF6; --muted:#A8A3C6; --line:#2E2A4A;
+  --pink:#FF5C9A; --pink-soft:#3A1628;
+  --violet:#A58BFF; --violet-soft:#2A2250;
+  --teal:#3FD9C6; --teal-soft:#123530;
+  --amber:#FFC24D; --amber-soft:#3D2E10;
+  --blue:#7BA3FF; --blue-soft:#182B52;
+  --on-solid:#12101F; --contact-bg:#3A2A8C;
+  color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.65;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 40px;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:4px}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;flex-wrap:wrap}
+.logo{font-family:var(--display);font-weight:800;font-size:1.3rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--pink);box-shadow:16px 0 0 var(--amber),32px 0 0 var(--teal);margin-right:34px}
+.nav{display:flex;align-items:center;gap:6px 24px;flex-wrap:wrap;font-size:15.5px}
+.nav a{text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:3px solid transparent;font-weight:500}
+.nav a:hover{color:var(--fg);border-color:var(--pink)}
+.theme{font:inherit;font-size:14px;background:var(--surface);color:var(--fg);border:2px solid var(--fg);border-radius:999px;padding:5px 14px;cursor:pointer}
+.theme:hover{background:var(--amber);color:#17142B;border-color:var(--amber)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center;padding:48px 0 56px}
+.hello{display:inline-block;margin:0 0 18px;background:var(--teal-soft);color:var(--teal);font-weight:700;font-size:1rem;padding:6px 16px;border-radius:999px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,10vw,6.4rem);line-height:.92;letter-spacing:-.035em;margin:0 0 24px}
+h1 .l1{display:block}
+h1 .l2{display:inline-block;color:var(--pink);background:linear-gradient(transparent 68%,var(--amber-soft) 68%);padding-right:.08em}
+.lede{font-size:1.25rem;color:var(--muted);max-width:34ch;margin:0 0 32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:12px;border:2px solid var(--fg);font-size:16px}
+.btn.primary{background:var(--pink);border-color:var(--pink);color:var(--on-solid)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.second{background:var(--violet-soft);border-color:var(--violet);color:var(--violet)}
+.btn.second:hover{background:var(--violet);color:var(--on-solid)}
+.btn.ghost:hover{background:var(--fg);color:var(--bg)}
+
+.stage{position:relative;padding:28px 28px 40px 8px;min-width:0}
+.mono{position:relative;z-index:2;background:var(--pink-soft);border:2px solid var(--fg);border-radius:24px;padding:34px 28px;box-shadow:10px 10px 0 var(--violet);display:flex;flex-direction:column;gap:6px}
+.mono .big{font-family:var(--display);font-weight:800;font-size:clamp(5rem,15vw,8rem);line-height:1;letter-spacing:-.04em;color:var(--pink)}
+.mono strong{font-family:var(--display);font-size:1.35rem}
+.mono span{color:var(--muted);font-size:15.5px}
+.dot{position:absolute;border-radius:50%;z-index:1}
+.d1{width:90px;height:90px;background:var(--amber);top:0;right:0}
+.d2{width:56px;height:56px;background:var(--teal);bottom:6px;left:0}
+.d3{width:34px;height:34px;background:var(--blue);top:40%;right:-8px}
+.tag{position:absolute;z-index:3;font-weight:700;font-size:14px;padding:7px 16px;border-radius:999px;border:2px solid var(--fg);background:var(--surface)}
+.t1{top:6px;left:0;background:var(--blue-soft);color:var(--blue)}
+.t2{bottom:0;right:14px;background:var(--amber-soft);color:#8A5A00}
+:root[data-theme="dark"] .t2{color:var(--amber)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .t2{color:var(--amber)}}
+
+/* stat tiles */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;padding-bottom:64px}
+.stat{border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:1}
+.stat span{font-size:15.5px;color:var(--fg)}
+.s1{background:var(--pink-soft)}.s1 b{color:var(--pink)}
+.s2{background:var(--teal-soft)}.s2 b{color:var(--teal)}
+.s3{background:var(--violet-soft)}.s3 b{color:var(--violet)}
+
+/* sections */
+section{padding:64px 0;border-top:2px solid var(--line);display:grid;grid-template-columns:190px minmax(0,1fr);gap:20px 48px}
+.label{margin:10px 0 0;align-self:start;justify-self:start;font-weight:700;font-size:.95rem;padding:5px 16px;border-radius:999px;background:var(--violet-soft);color:var(--violet)}
+#skills .label{background:var(--teal-soft);color:var(--teal)}
+#work .label{background:var(--pink-soft);color:var(--pink)}
+#path .label{background:var(--amber-soft);color:#8A5A00}
+:root[data-theme="dark"] #path .label{color:var(--amber)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #path .label{color:var(--amber)}}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4.4vw,3rem);line-height:1.05;letter-spacing:-.025em;margin:0 0 22px;text-wrap:balance}
+p{margin:0 0 16px;max-width:62ch}
+
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-top:30px}
+.fact{border-radius:14px;padding:16px 18px;border:2px solid var(--fg);background:var(--surface)}
+.fact small{display:block;color:var(--muted);font-size:14px;margin-bottom:2px}
+.fact strong{font-family:var(--display);font-size:1.15rem}
+.fact:nth-child(1){border-color:var(--pink)}.fact:nth-child(2){border-color:var(--teal)}
+.fact:nth-child(3){border-color:var(--violet)}.fact:nth-child(4){border-color:var(--amber)}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.skill{border-radius:18px;padding:22px;background:var(--cs);min-width:0}
+.skill h3{font-family:var(--display);font-size:1.2rem;margin:0 0 12px;color:var(--c)}
+.skill .chips span{background:var(--surface);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:14px;font-weight:500;padding:4px 12px;border-radius:999px}
+.c1{--c:var(--pink);--cs:var(--pink-soft)}
+.c2{--c:var(--teal);--cs:var(--teal-soft)}
+.c3{--c:var(--violet);--cs:var(--violet-soft)}
+.c4{--c:var(--blue);--cs:var(--blue-soft)}
+.c5{--c:var(--amber);--cs:var(--amber-soft)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:22px}
+.card{background:var(--surface);border:2px solid var(--fg);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--c)}
+.card .head{background:var(--cs);border-bottom:2px solid var(--fg);padding:20px 24px;font-family:var(--display);font-weight:800;font-size:2rem;line-height:1;color:var(--c);letter-spacing:-.02em}
+.card .body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{font-family:var(--display);font-size:1.3rem;line-height:1.2;margin:0}
+.card p{color:var(--muted);font-size:15.5px;margin:0}
+.card .chips{margin-top:auto;padding-top:6px}
+.card .chip{background:var(--cs);color:var(--fg)}
+
+.path{list-style:none;margin:0;padding:0}
+.path li{padding:2px 0 24px 28px;position:relative;border-left:3px solid var(--line);margin-left:7px}
+.path li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--c);border:3px solid var(--bg)}
+.path li:last-child{padding-bottom:0}
+.path h3{font-family:var(--display);font-size:1.2rem;margin:0 0 4px}
+.path p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* contact */
+.contact{margin-top:64px;background:var(--contact-bg);color:#fff;border-radius:28px;padding:56px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 56px;align-items:center;position:relative;overflow:hidden}
+.contact::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:var(--pink);right:-70px;top:-70px;opacity:.9}
+.contact h2{color:#fff;margin:0 0 14px}
+.contact p{color:#E4DDFF;margin:0}
+.contact-list{display:grid;gap:12px;margin:0;padding:0;list-style:none;position:relative;z-index:1}
+.contact-list li{display:flex;justify-content:space-between;align-items:center;gap:16px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:14px 18px;flex-wrap:wrap}
+.contact-list span{color:#D5CCFF;font-size:14.5px}
+.contact-list b{font-weight:700;word-break:break-word;color:#fff}
+.contact-list a{text-decoration:none}
+.contact-list a:hover b{text-decoration:underline}
+footer{margin-top:36px;color:var(--muted);font-size:14.5px;text-align:center}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:minmax(0,1fr);padding:32px 0 48px;gap:36px}
+  section{grid-template-columns:minmax(0,1fr);gap:6px;padding:48px 0}
+  .contact{grid-template-columns:minmax(0,1fr);padding:40px 24px}
+  .mono{box-shadow:6px 6px 0 var(--violet)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#top"><i></i>Zainab Naeem</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#path">Learning</a><a href="#contact">Contact</a>
+      <button class="theme" id="theme" type="button" aria-label="Switch light or dark theme">Theme</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <p class="hello">Hello, I am</p>
+        <h1><span class="l1">Zainab</span><span class="l2">Naeem</span></h1>
+        <p class="lede">A student of Artificial Intelligence who enjoys building software and explaining it clearly.</p>
+        <div class="btns">
+          <a class="btn primary" href="#work">See my projects</a>
+          <a class="btn second" href="#contact">Contact me</a>
+          <a class="btn ghost" href="https://github.com/zainabnaeem09">GitHub</a>
+        </div>
+      </div>
+      <div class="stage">
+        <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+        <span class="tag t1">C++</span><span class="tag t2">Python</span>
+        <div class="mono">
+          <div class="big">ZN</div>
+          <strong>Artificial Intelligence student</strong>
+          <span>C++, Python and web development</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat s1"><b>6</b><span>Projects built</span></div>
+      <div class="stat s2"><b>4</b><span>Languages used</span></div>
+      <div class="stat s3"><b>AI</b><span>Field of study</span></div>
+    </div>
+
+    <section id="about">
+      <p class="label">About me</p>
+      <div>
+        <h2>I like understanding how things work, then making them better.</h2>
+        <p>I am Zainab, a student of Artificial Intelligence. Most of my time goes into C++ and object-oriented programming, where I practise planning clean classes before I start writing code.</p>
+        <p>I enjoy turning a plain problem into a program that runs, and then writing about it so anyone can follow the idea. Programming and technical writing are the two skills I am growing side by side.</p>
+        <div class="facts">
+          <div class="fact"><small>Studying</small><strong>Artificial Intelligence</strong></div>
+          <div class="fact"><small>Main language</small><strong>C++</strong></div>
+          <div class="fact"><small>Focus</small><strong>OOP and clean code</strong></div>
+          <div class="fact"><small>Also practising</small><strong>Technical writing</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <p class="label">Skills</p>
+      <div>
+        <h2>What I work with</h2>
+        <div class="skills">
+          <div class="skill c1"><h3>Programming</h3><div class="chips"><span class="chip">C++</span><span class="chip">Python</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Git</span></div></div>
+          <div class="skill c2"><h3>OOP concepts</h3><div class="chips"><span class="chip">Classes</span><span class="chip">Inheritance</span><span class="chip">Polymorphism</span><span class="chip">Operator overloading</span></div></div>
+          <div class="skill c3"><h3>Problem solving</h3><div class="chips"><span class="chip">Arrays and strings</span><span class="chip">Algorithms</span><span class="chip">Debugging</span><span class="chip">UML</span><span class="chip">Software testing</span></div></div>
+          <div class="skill c4"><h3>Communication</h3><div class="chips"><span class="chip">Technical writing</span><span class="chip">Reports</span><span class="chip">Presentations</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <p class="label">Projects</p>
+      <div>
+        <h2>Things I have built</h2>
+        <div class="cards">
+          <article class="card c1">
+            <div class="head">LMS</div>
+            <div class="body">
+              <h3>Learning Management System</h3>
+              <p>Students, teachers and courses are modelled as classes. Enrol in courses, record marks and keep all records saved to a file.</p>
+              <div class="chips"><span class="chip">C++</span><span class="chip">OOP</span><span class="chip">File handling</span></div>
+            </div>
+          </article>
+          <article class="card c2">
+            <div class="head">Shop</div>
+            <div class="body">
+              <h3>Online Shopping System</h3>
+              <p>Browse products, add them to a cart and check out with the total calculated for you. Products, customers and orders are separate classes.</p>
+              <div class="chips"><span class="chip">C++</span><span class="chip">Classes</span><span class="chip">Inheritance</span></div>
+            </div>
+          </article>
+          <article class="card c3">
+            <div class="head">Records</div>
+            <div class="body">
+              <h3>Student Record Manager</h3>
+              <p>A Person base class with Student and Teacher classes under it, showing inheritance and how each type prints its own details.</p>
+              <div class="chips"><span class="chip">C++</span><span class="chip">Inheritance</span><span class="chip">Polymorphism</span></div>
+            </div>
+          </article>
+          <article class="card c5">
+            <div class="head">Toolkit</div>
+            <div class="body">
+              <h3>String and Array Toolkit</h3>
+              <p>Small utilities to reverse a string, check palindromes, count character frequency and find the largest and smallest in an array.</p>
+              <div class="chips"><span class="chip">C++</span><span class="chip">Arrays</span><span class="chip">Strings</span></div>
+            </div>
+          </article>
+          <article class="card c4">
+            <div class="head">Hospital</div>
+            <div class="body">
+              <h3>Hospital Management System</h3>
+              <p>Patients, doctors and appointments managed in one program. Planned first with requirements and UML class diagrams, then built and tested.</p>
+              <div class="chips"><span class="chip">C++</span><span class="chip">UML</span><span class="chip">Software design</span></div>
+            </div>
+          </article>
+          <article class="card c1">
+            <div class="head">Tasks</div>
+            <div class="body">
+              <h3>Task Manager Web App</h3>
+              <p>A simple app to add, edit, complete and delete daily tasks, built through requirements, design, coding, testing and version control with Git.</p>
+              <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Git</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="path">
+      <p class="label">Learning</p>
+      <div>
+        <h2>How my learning has gone</h2>
+        <ol class="path">
+          <li class="c1"><h3>Arrays and strings</h3><p>Learned to store and process data, and to think about every index before running the loop.</p></li>
+          <li class="c2"><h3>Operator overloading</h3><p>Made my own classes behave like numbers, and saw how readable code can be.</p></li>
+          <li class="c3"><h3>Inheritance</h3><p>Reused code by building classes on top of each other instead of copying it.</p></li>
+          <li class="c5"><h3>Next: algorithms and machine learning</h3><p>Moving from structure to intelligence: search, decision making and learning from data.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="contact" id="contact">
+      <div>
+        <h2>Let's work together</h2>
+        <p>Have a project, an internship or a question about my work? Send me a message.</p>
+      </div>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:znbnaeem09@gmail.com"><b>znbnaeem09@gmail.com</b></a></li>
+        <li><span>Phone</span><a href="tel:03259414904"><b>03259414904</b></a></li>
+        <li><span>GitHub</span><a href="https://github.com/zainabnaeem09"><b>github.com/zainabnaeem09</b></a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>© 2026 Zainab Naeem</footer>
+</div>
+
+<script>
+document.getElementById('theme').addEventListener('click',function(){
+  var r=document.documentElement;
+  var dark=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+  r.setAttribute('data-theme',dark?'light':'dark');
+});
+</script>
+
+</body></html>
